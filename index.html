@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Equity universal — Construction • Materials • Real Estate</title>
+
+  <!-- Elegant fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Basic meta for SEO -->
+  <meta name="description" content="Equity Universal — Suppliers of crushed granite, contracting services and real estate management. Modern, reliable and efficient cars." />
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer ></script>
+</head>
+<body>
+
+  <!-- Animated background layers -->
+  <header>
+    <div class="wrap nav">
+      <div class="brand">
+        <div class="logo">EU</div>
+        <div>
+          <h1>Equity Universal</h1>
+    <div class="head-des">Construction Materials • Contractors • Real Estate • Automobile sales </div>
+        </div>
+      </div>
+
+      <nav aria-label="Primary navigation">
+        <ul>
+          <li class="dropdown">
+            <a href="#">Services ▾</a>
+            <div class="dropdown-menu" role="menu">
+              <a href="#materials" role="menuitem">Crushed Granite Supply</a>
+              <a href="#contracting" role="menuitem">Contracting & Civil Works</a>
+              <a href="#realestate" role="menuitem">Real Estate Management</a>
+              <a href="#Cars" role="menuitem">Automobile-Sales</a>
+            </div>
+          </li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      
+    </div>
+  </header>
+
+  <main style="padding-top:100px">
+    <div class="wrap">
+
+      <!-- HERO -->
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="headline">
+          <p style="color:var(--accent-2);font-weight:700;margin:0">Reliable • Local • Professional</p>
+          <h2 id="hero-title" class="title">Quality crushed granite, expert contracting , proactive real estate management and High-quality Automobile-Sales</h2>
+          <p class="lead">We deliver construction materials at scale, manage property portfolios, and undertake contracting work — from site preparation to finishing. Trusted by developers and contractors nationwide in Nigeria.</p>
+          <p class="motto">We have a register</p>
+          <div style="display:flex;gap:12px;align-items:center">
+            <a class="cta" href="#projects">View Projects</a>
+            <a class="ghost" href="#materials">Our Materials</a>
+          </div>
+
+          <div class="quick-cards" aria-hidden="true">
+            <div class="card"><strong>200k+ tonnes</strong><br><small class="sr-only">Annually crushed stone supply</small><span style="display:block;color:var(--muted)">Annual crushed stone supply</span></div>
+            <div class="card"><strong>20+</strong><br><span style="display:block;color:var(--muted)">Completed projects</span></div>
+            <div class="card"><strong>24/7</strong><br><span style="display:block;color:var(--muted)">Site support & delivery</span></div>
+            <div class="card"><strong>Property management</strong><br><span style="display:block;color:var(--muted)">Commercial & residential</span></div>
+          </div>
+        </div>
+
+        <aside aria-label="Contact card" style="position:relative">
+          <div style="background:linear-gradient(75deg, rgb(37, 73, 181), rgb(35, 94, 123));padding:18px;border-radius:14px;box-shadow:0 20px 60px rgba(2,10,12,0.6); color: white;">
+            <h3 style="margin-top:0;font-family:'Playfair Display',serif">Get a quick quote</h3>
+            
+            <form id="quick-quote" onsubmit="event.preventDefault(); quickQuote()">
+              <label class="sr-only" for="qname">Name</label>
+              <input id="qname" placeholder="Your name" required />
+              <label class="sr-only" for="qemail">Email</label>
+              <input id="qemail" placeholder="Email or phone" required />
+              <label class="sr-only" for="qservice">Service</label>
+              <select id="qservice">
+                <option>Crushed granite</option>
+                <option>Contracting</option>
+                <option>Real estate management</option>
+                <option> Automobile-Sales</option>
+              </select>
+              <button class="cta" style="width:100%;margin-top:8px" type="submit" target="wa.me/=234916418157">Request </button>
+            </form>
+          </div>
+        </aside>
+      </section>
+
+      <!-- SERVICES -->
+      <section id="materials" style="margin-top:36px">
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:12px">
+          <h2 style="margin:0">What we do</h2>
+          <p style="color:var(--muted);margin:0">Integrated services across supply, construction and property management.</p>
+        </div>
+
+        <div style="margin-top:16px" class="grid">
+          <div class="service">
+            <h3>Crushed Granite Supply</h3>
+            <p style="color:var(--muted)">High-quality granite in multiple grades. Bulk delivery, stockpiling options and site placement logistics.</p>
+            <ul style="color:var(--muted);margin:4px 0 0;padding-left:8px">
+              <li>we sell  granite in Multiple size grades :Dust,1/2inch ,3/4down,7/8hardcore</li>
+              
+              <li>Testing & quality assurance</li>
+              <li>Transport & offloading</li>
+            </ul>
+          </div>
+
+          <div class="service" id="contracting">
+            <h3>Contracting & Civil Works</h3>
+            <p style="color:var(--muted)">From earthworks to finishing — managed teams, machinery and certified supervisors.</p>
+            <ul style="color:var(--muted);margin:4px 0 0;padding-left:8px">
+              <li>Site preparation</li>
+              <li>Foundations & slabs</li>
+              <li>Finishes & handover</li>
+            </ul>
+          </div>
+
+          <div class="service" id="realestate">
+            <h3>Real Estate Management</h3>
+            <p style="color:var(--muted)">Property maintenance, tenancy management and portfolio reporting for landlords.</p>
+            <ul style="color:var(--muted);margin:4px 0 0;padding-left:8px">
+              <li>Rent collection & contracts</li>
+              <li>Maintenance & repairs</li>
+              <li>Inspections & compliance</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class ="service" id="Automobile">
+          <h3>Automobile sales</h3>
+          <p style="color:var(--muted);"> Buy cars at a Highly affordable prices </p>
+          <ul style="color: var(--muted);margin: 4px 0 0;padding-left: 8px;">
+            <li></li>
+            <li>Focus on trust, variety, and affordability.</li>
+
+          </ul>
+        </div>
+      </section>
+
+      <!-- PROJECTS CAROUSEL -->
+      <section id="projects" style="margin-top:36px">
+        <h2 style="margin:0 0 12px">Selected projects</h2>
+        <div class="projects">
+          <div class="carousel" aria-roledescription="carousel">
+            <div class="slides" id="slides">
+              <div class="slide">
+                <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=abcd" alt="Large quarry with crushing plant">
+                <div>
+                  <h3>Real-estate Management</h3>
+                  <p style="color:var(--muted)">Full-scale quarry operation supplying construction aggregates to major regional projects.</p>
+                </div>
+              </div>
+
+              <div class="slide">
+                <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=efgh" alt="Construction site with heavy machines">
+                <div>
+                  <h3>cars</h3>
+                  <p style="color:var(--muted)">Contracted roadworks including sub-base preparation and material laying.</p>
+                </div>
+              </div>
+
+              <div class="slide">
+                <img src="https://images.unsplash.com/photo-1505691723518-36a2e69b7f3b?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=ijkl" alt="Managed residential building">
+                <div>
+                  <h3>Property Management</h3>
+                  <p style="color:var(--muted)">Managed multi-unit properties with tenant liaison, repairs and compliance reporting.</p>
+                </div>
+              </div>
+            </div>
+
+            
+              <div class="slide">
+                <img src="https://images.unsplash.com/photo-1505691723518-36a2e69b7f3b?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=ijkl" alt="Managed residential building">
+                <div>
+                  <h3>Granite Supply</h3>
+                  <p style="color:var(--muted)">.</p>
+                </div>
+              </div>
+            </div>
+            <div class="controls" aria-hidden="true">
+              <button id="prev">◀</button>
+              <button id="next">▶</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ABOUT -->
+      <section id="about" style="margin-top:36px">
+        <div class="about">
+          <div style="flex:1">
+            <h2>About Equity Universal</h2>
+            <p style="color:var(--muted)">Equity universal is a dynamic and diversified company committed to delivering excellence across multiple industries. With a strong presence in automobile sales, real estate contracting, and the supply of crushed granite, we have built a reputation for reliability, quality, and customer satisfaction.</p>
+            <p style="color:var(--muted)">In the automotive sector, we provide clients with access to a wide range of cars—both brand-new and pre-owned—ensuring affordability, durability, and trust with every transaction. Our real estate and contracting division focuses on developing and managing residential and commercial properties while executing construction projects that meet modern standards of quality and design. Complementing these services, our granite and building material supply unit delivers premium crushed granite and construction resources, supporting builders, developers, and contractors with durable and cost-effective solutions.</p>
+             <p style="color:var(--muted)">What sets us apart is our ability to operate seamlessly across these sectors, providing clients with a one-stop solution for their needs—whether driving, building, or investing. Guided by values of integrity, innovation, and customer-first service,  continues to grow as a trusted brand that builds lasting relationships while contributing to sustainable development.</p>
+          </div>
+
+          <div style="width:320px">
+            <div class="stats">
+              <div class="stat"><strong>98%</strong><div style="color:var(--muted)">On-time deliveries</div></div>
+              <div class="stat"><strong>150+</strong><div style="color:var(--muted)">Projects delivered</div></div>
+              <div class="stat"><strong>8+</strong><div style="color:var(--muted)">Years of combined experience</div></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section id="contact" style="margin-top:36px;margin-bottom:40px">
+        <h2>Contact us</h2>
+        <div style="display:grid;grid-template-columns:1fr 380px;gap:18px;margin-top:12px;cursor: pointer;">
+          <div>
+            <form id="contact-form" onsubmit="event.preventDefault(); submitContact()">
+              <input id="name" placeholder="Full name" required />
+              <input id="email" placeholder="Email or phone" required />
+              <select id="interest">
+                <option>Request materials</option>
+                <option>Hire contracting</option>
+                <option>Property management</option>
+              </select>
+              <textarea id="message" placeholder="Details & location" rows="6" required></textarea>
+              <button class="cta" type="submit">Send message</button>
+            </form>
+          </div>
+
+          <aside style="background:linear-gradient(180deg, rgba(255,255,255,0.02),transparent);padding:18px;border-radius:12px">
+            <h3 style="margin-top:0">Office & Logistics</h3>
+            <p style="color:var(--muted);margin-bottom:8px">Head Office: Ayomide filling station iyana-mortuary, Abeokuta 2 Beside fanimora filling station ,saje Abeokuta, ogun state , Ogun state; (example)</p>
+            <p style="color:var(--muted);margin-bottom:8px">Phone: +234 916 641 8157, +234 810 310 4228</p>
+            <p style="color:var(--muted);margin-bottom:0">Email: ibrahimoluwasegun2017@gmail.com </p>
+          </aside>
+        </div>
+      </section>
+
+      <!-- FOOTER -->
+      <footer>
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+          <div>
+            <strong>Equity Universal</strong>
+            <div style="color:var(--muted)">Construction • Crushed Granite • Property • Cars Dealing</div>
+          </div>
+          <div style="color:var(--muted)">© <span id="year"></span> Equity Universal. All rights reserved.</div>
+
+        </div>
+
+        <!--quote -->
+        <section id="quick "></section>
+       <h3 > excellence through integrity  </h3>
+
+        </div>
+      </footer>
+    </div>
+  </main>
+</body>
+</html>
